@@ -34,6 +34,9 @@ const EXPANDED_RAW = [
 ];
 
 const EXPANDED_TIMELINES = {
+  mediatek: [
+    { date: "2026-12-01", tag: "AI客製晶片／資金／資料中心", overseas: false, source: "media", sourceCategory: "media", market: "domestic", title: "聯發科洽談約450億元聯貸，支援資料中心客製化 AI 晶片業務", link: "https://www.taipeitimes.com/News/biz/archives/2026/12/01/2003868649", linkLabel: "Taipei Times／Bloomberg" }
+  ],
   cht: [
     { date: "2026-10-20", tag: "AI資料中心／動土", overseas: false, source: "media", sourceCategory: "media", market: "domestic", title: "是方虎尾 AI 資料中心動土：投資約33億元、全棟16MW，預計2028年下半年營運", link: "https://www.cna.com.tw/news/afe/202610200165.aspx", linkLabel: "中央社" },
     { date: "2026-10-15", tag: "AI 布局／新創投資", overseas: false, source: "media", sourceCategory: "media", market: "domestic", title: "中華電培育逾80家新創，再設2家AI子公司", link: "https://www.cna.com.tw/news/afe/202610150293.aspx", linkLabel: "中央社" }
