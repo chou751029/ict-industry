@@ -53,6 +53,7 @@ const EXPANDED_TIMELINES = {
     { date: "2026-11-25", tag: "越南製造／設備移轉", overseas: true, source: "media", sourceCategory: "media", market: "foreign", title: "智邦移轉約3.17億元設備予全資越南子公司，供營運與集團資源整合", link: "https://www.cna.com.tw/news/afe/202611253004.aspx", linkLabel: "中央社" }
   ],
   tsmc: [
+    { date: "2026-12-04", tag: "美國擴建／第五廠動土與南區啟用", overseas: true, source: "official", sourceCategory: "official", market: "foreign", title: "台積電 Arizona 第五座先進晶圓廠動土，Phoenix 南區園區啟用", link: "https://pr.tsmc.com/japanese/news/3358", linkLabel: "TSMC" },
     { date: "2026-11-30", tag: "全球擴產／承攬商安全與供應鏈治理", overseas: false, source: "media", sourceCategory: "media", market: "global", title: "台積電：全球產能擴展下每日逾6萬承攬商人員進出新建及既有廠區，啟動BRA賦能行動", link: "https://www.cna.com.tw/news/afe/202611300061.aspx", linkLabel: "中央社" },
     { date: "2026-11-27", tag: "德國設廠／投產準備與人才", overseas: true, source: "media", sourceCategory: "media", market: "foreign", title: "ESMC Dresden 晶圓廠主體結構完成，預計2027年底投產；明年估500至800名台灣人才赴薩克森邦", link: "https://www.cna.com.tw/news/afe/202611270023.aspx", linkLabel: "中央社" },
     { date: "2026-11-26", tag: "美國擴建／第五階段動土", overseas: true, source: "media", sourceCategory: "media", market: "foreign", title: "AP：台積電 Arizona 第五階段新晶圓廠將於 12/4 動土", link: "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85", linkLabel: "Associated Press" },
