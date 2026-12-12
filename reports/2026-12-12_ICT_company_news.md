@@ -4,9 +4,11 @@
 
 ## 本次結論
 
-本輪新增 **1 筆** 已驗證的全球 ICT 基礎設施供應鏈新聞至 Google 試算表「ICT產業新聞」與網站「近期 ICT 產業新聞」；49 家企業本輪沒有 URL 未入庫的合格新聞。
+本日增量輪次新增 **1 筆** 已驗證的全球 ICT 製造供應鏈新聞至 Google 試算表「ICT產業新聞」與網站「近期 ICT 產業新聞」；49 家企業本輪沒有 URL 未入庫的合格新聞。
 
 ## 本次新增並已入庫
+
+- **Doosan begins construction of 180 bln-won CCL plant in Thailand**【Doosan 在泰國啟動 1,800 億韓元高階 CCL 廠建設】｜英文／韓國、泰國｜2026-12-11｜[Yonhap 直接原文](https://en.yna.co.kr/view/AEN20261211007100320)。Doosan 在泰國 Samut Prakan 省 Bang Bo 的 Araya Industrial Park 舉行高階銅箔基板（CCL）廠動土儀式，投資約1,800億韓元、用地約7.3萬平方公尺，供應 AI 加速器、網路交換器與光模組用 CCL；目標2028年第一季試產、第二季量產，並按需求分期擴產。來源逐頁核對其標題、發布時間、媒體與內文，並引述 Doosan 新聞稿；該 URL 未見於兩個新聞分頁或網站。應追蹤泰國許可、設備訂單、電水接入、BOI 誘因、客戶驗證及量產爬坡。
 
 - **Datagrid signs agreement with Transpower to deliver grid connection for its 300MW clean AI data centre in Southland**【Datagrid 與 Transpower 簽約，為 Southland 300MW 綠色 AI 資料中心建置電網接入】｜英文／紐西蘭｜2026-12-09｜[Datagrid 直接原文](https://www.datagrid.nz/pr1-rc)。Datagrid 與 Transpower 簽署開發協議，為 Makarewa 300MW AI 資料中心園區設置由 Transpower 持有營運的 220/33kV 變電站，最高供應約350MW；四具120MVA變壓器將隨園區分期投運。Datagrid 已預購主要設備，HEB Construction 負責平台工程；2027年初開工、首具變壓器2027年底投運、全站2028年完成。此案是具體的選址、接電與施工里程碑，應追蹤最終投資決定、接電成本、工程許可與設備交期。
 
@@ -33,8 +35,8 @@
 
 ## 寫入、網站與品質檢查
 
-- Google 試算表「新聞追蹤」新增 **0** 列；「ICT產業新聞」新增 **1** 列。
-- 網站「近期 ICT 產業新聞」新增 **1** 筆；49 家企業時間軸新增 **0** 筆。
+- Google 試算表「新聞追蹤」新增 **0** 列；「ICT產業新聞」本日累計新增 **2** 列（本增量輪 **1** 列）。
+- 網站「近期 ICT 產業新聞」本日累計新增 **2** 筆（本增量輪 **1** 筆）；49 家企業時間軸新增 **0** 筆。
 - 以 `node --check` 檢查 `companies-expanded.js` 與 `support.js`；另檢查 `index.html` 內嵌 JavaScript。49 家設定維持 base 17 + expanded 32；保留工作目錄既有未提交變更。
 
 ## 最優先人工複核
@@ -44,3 +46,4 @@
 3. 台積電 Arizona 第五廠的建照、接電／用水、先進封裝設備與在地供應商實際進度。
 4. Samsung／Modexus 的監管、股東核准與29座製造據點整合；目前僅為待完成併購。
 5. Enphase Arlington IQ SST 模組的實際投資、產能、UL與客戶驗證時程；48GW為條件性理論值。
+6. Doosan 泰國 CCL 廠的 BOI 誘因、環境／施工許可、供水供電、設備進場與2028年客戶驗證節點。
