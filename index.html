@@ -1214,6 +1214,7 @@ INDUSTRY_NEWS.filter((news) => news.taiwanOverseasFactory === true || news.syncT
       link: news.link,
       linkLabel: news.source
     });
+    companyItem.timeline.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
   });
 });
 
